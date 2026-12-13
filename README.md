@@ -1,8 +1,22 @@
-# Merhaba, ben {Murat Ayaz Diricanlı}(#Merhaba-ben-Murat-Ayaz-Diricanlı)
+# <a id="merhaba"></a>Merhaba, ben Murat Ayaz Diricanlı
 
-Aktaş Mesleki ve Teknik Anadolu Lisesi öğrencisiyim. Yazılım geliştirme, SQL, işletim sistemleri ve yapay zekâ alanlarında kendimi geliştiriyorum. Yapay zekâ destekli araçlardan yararlanarak projeler geliştiriyor ve çalışmalarımı burada paylaşıyorum. Veri tabanı yönetimi, sistem altyapıları ve modern yazılım geliştirme süreçleri üzerine çalışmalar yapıyorum. Hedefim, güçlü bir teknik altyapıya sahip başarılı bir mühendis olmak.
+[Hakkımda](#hakkımda) • [İlgi Alanlarım](#ilgi-alanlarım) • [Teknolojiler](#kullandığım-teknolojiler)
 
-## {İlgi Alanlarım}(# ilgi-alanlarım)
+---
+
+## <a id="hakkımda"></a>Hakkımda
+
+Aktaş Mesleki ve Teknik Anadolu Lisesi öğrencisiyim. Yazılım geliştirme, SQL, işletim sistemleri ve yapay zekâ alanlarında kendimi geliştiriyorum.
+
+Yapay zekâ destekli araçlardan yararlanarak projeler geliştiriyor ve çalışmalarımı burada paylaşıyorum. Veri tabanı yönetimi, sistem altyapıları ve modern yazılım geliştirme süreçleri üzerine çalışmalar yapıyorum.
+
+Hedefim, güçlü bir teknik altyapıya sahip başarılı bir mühendis olmak.
+
+[⬆ Ana Sayfaya Dön](#merhaba)
+
+---
+
+## <a id="ilgi-alanlarım"></a>İlgi Alanlarım
 
 - Yazılım Geliştirme
 - Yapay Zekâ
@@ -11,14 +25,18 @@ Aktaş Mesleki ve Teknik Anadolu Lisesi öğrencisiyim. Yazılım geliştirme, S
 - Masaüstü Uygulamaları
 - Otomasyon Sistemleri
 
-## Kullandığım Teknolojiler
+[⬆ Ana Sayfaya Dön](#merhaba)
 
-**Diller**
+---
+
+## <a id="kullandığım-teknolojiler"></a>Kullandığım Teknolojiler
+
+**Programlama Dilleri**
 - Python
 - C#
 - SQL
 
-**Araçlar**
+**Geliştirme Araçları**
 - Git
 - GitHub
 - Visual Studio
@@ -29,3 +47,5 @@ Aktaş Mesleki ve Teknik Anadolu Lisesi öğrencisiyim. Yazılım geliştirme, S
 - Vibe Coding
 - Yapay Zekâ Araçları
 - İlişkisel Veri Tabanları
+
+[⬆ Ana Sayfaya Dön](#merhaba)
