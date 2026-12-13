@@ -6,7 +6,7 @@
 
 ## <a id="hakkımda"></a>Hakkımda
 
-Aktaş Mesleki ve Teknik Anadolu Lisesi öğrencisiyim. Yazılım geliştirme, SQL, işletim sistemleri ve yapay zekâ alanlarında kendimi geliştiriyorum.
+Aktaş Atatürk Mesleki ve Teknik Anadolu Lisesi öğrencisiyim. Yazılım geliştirme, SQL, işletim sistemleri ve yapay zekâ alanlarında kendimi geliştiriyorum.
 
 Yapay zekâ destekli araçlardan yararlanarak projeler geliştiriyor ve çalışmalarımı burada paylaşıyorum. Veri tabanı yönetimi, sistem altyapıları ve modern yazılım geliştirme süreçleri üzerine çalışmalar yapıyorum.
 
